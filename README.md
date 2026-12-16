@@ -1,6 +1,7 @@
-7.	Move to the next node using the next pointer.
 
 Program:
+
+//type your code here
 ```
 struct Node   
 {  
@@ -17,18 +18,17 @@ void display()
     }
 }
 ```
-Output:
 
-//type your code here
 
 Output:
-<img width="271" height="295" alt="image" src="https://github.com/user-attachments/assets/3d5837fb-1401-4f4e-ba53-3228c7aa5c85" />
 
 //paste your output here
+<img width="406" height="463" alt="Screenshot 2026-11-29 090749" src="https://github.com/user-attachments/assets/c0803438-1ae9-438b-9f40-09ce97c1f62f" />
+
 
 
 Result:
-@@ -40,11 +55,30 @@ Algorithm:
+@@ -40,11 +57,29 @@ Algorithm:
 
 Program:
 
@@ -50,18 +50,17 @@ void pop()
         printf("stack is empty");
     }
 }
-
 ```
+
 
 Output:
 
 //paste your output here
-<img width="632" height="357" alt="image" src="https://github.com/user-attachments/assets/d8bc817f-8b8a-4404-a100-33b3ba9828d0" />
+<img width="1007" height="562" alt="Screenshot 2026-11-29 090848" src="https://github.com/user-attachments/assets/b4b7e320-b778-4ed7-9932-ffe054d7a070" />
 
 
 
-
-@@ -64,11 +98,36 @@ Algorithm:
+@@ -64,11 +99,37 @@ Algorithm:
 
 Program:
 
@@ -92,15 +91,16 @@ void display()
 }
 ```
 
+
 Output:
 
 //paste your output here
-<img width="336" height="323" alt="image" src="https://github.com/user-attachments/assets/07d06b2b-3674-44a2-94c2-21f3ce554d24" />
+<img width="535" height="510" alt="Screenshot 2026-11-29 090949" src="https://github.com/user-attachments/assets/d424e3ec-7499-4965-aa46-dc59d5cba1a7" />
 
 
 Result:
 Thus, the program to display queue elements using linked list is verified successfully.
-@@ -90,11 +149,36 @@ Algorithm:
+@@ -90,11 +151,35 @@ Algorithm:
 
 Program:
 
@@ -129,24 +129,21 @@ void enqueue(int data)
 }
 ```
 
+
 Output:
 
 //paste your output here
-
-<img width="342" height="327" alt="image" src="https://github.com/user-attachments/assets/7b5e7c0d-f29b-4b08-896a-e5c6c69c6ed0" />
-
+<img width="535" height="516" alt="Screenshot 2026-11-29 091042" src="https://github.com/user-attachments/assets/93b5b2de-fad1-49f4-9bc2-1886a9e8673c" />
 
 
 Result:
 Thus, the program to insert elements in queue using linked list is verified successfully.
-@@ -117,11 +201,32 @@ o	If the queue is not empty, return the data stored in the front node of the lin
+@@ -117,16 +202,34 @@ o	If the queue is not empty, return the data stored in the front node of the lin
 
 Program:
 
 //type your code here
-
 ```
-
 struct Node
 {
    float data;
@@ -163,14 +160,18 @@ void peek()
         printf("%.2f",front->data);
     }
 }
-
 ```
+
+
 Output:
 
 //paste your output here
 
+<img width="423" height="540" alt="Screenshot 2026-11-29 091130" src="https://github.com/user-attachments/assets/2af9a519-3053-4cf3-9441-4214d4ec56b2" />
 
-<img width="272" height="340" alt="image" src="https://github.com/user-attachments/assets/821510a2-a8fd-4d03-945a-fd0f5a44fa6c" />
 
 
+Result:
+
+Thus, the program to retrieve the "peek" (the front element) of a queue implemented using a linked list is verified successfully.
 
